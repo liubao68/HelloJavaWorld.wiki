@@ -39,6 +39,8 @@ public Person query(@RequestBody String id);
    public class GroupOfPerson {IPerson master ...}
 ```
 
+开发者不用担心记不住这些约束，程序启动的时候会检查，并给于错误提示。
+
 ## 协议上的差异 
 尽管ServiceComb-Java-Chassis实现了不同协议之间开发方式的透明，受限于底层协议的限制，不同的协议还是有少量差异。
 
