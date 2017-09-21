@@ -17,7 +17,7 @@ public Person query(@PathVariable String id);
 public Person query(@RequestBody String id); 
 ```
 
-通常，我们会将简单的数据类型，比如String, int等在RequestParam或者PathVariable传递，而把复杂的数据类型使用JSON编码以后在RequestBody传递，以减少由于HTTP协议限制出现的各种问题。
+通常，我们会将简单的数据类型，比如String, int等在RequestParam或者PathVariable传递，而把复杂的数据类型使用JSON编码以后在RequestBody传递，以减少HTTP协议限制可能给开发者带来的各种问题。
 
 ## 详细的约束列表 
 开发者不能在接口定义的时候使用如下类型：
