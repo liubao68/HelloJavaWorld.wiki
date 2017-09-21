@@ -38,3 +38,15 @@ public Person query(@RequestBody String id);
 ```java
    public class GroupOfPerson {IPerson master ...}
 ```
+
+## 协议上的差异 
+尽管ServiceComb-Java-Chassis实现了不同协议之间开发方式的透明，受限于底层协议的限制，不同的协议还是有少量差异。
+
+* map，key只支持string
+
+* highway (protobuf限制)
+  1. 不支持在网络上传递null，包括Collection、array中的元素，map的value
+  2. 长度为0的数组、list，不会在网络上传递，接收端解码出来就是默认值
+
+* springmvc  
+  1. 不支持Date作为path、query参数。 因为springmvc直接将Date做toString放在path、query中，与swagger的标准不匹配。
