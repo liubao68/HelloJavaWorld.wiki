@@ -21,7 +21,8 @@ public class Person {String name;}
 ```java
    public class PersonHolder<T> {...}
 ```
-* 上述类型的集合类型或者没指定类型的集合，比如：List<IPerson>, Map<String, PersonHolder<?>>, List, Map等。 List<String>, List<Person>这些具体类型是支持的。
+* 上述类型的集合类型或者没指定类型的集合，比如：List<IPerson>, Map<String, PersonHolder<?>>, List, Map等。 List\<String\>, List\<Person\>这些具体类型是支持的。
+
 * 包含上述类型作为属性的类型
 ```java
    public class GroupOfPerson {IPerson master ...}
